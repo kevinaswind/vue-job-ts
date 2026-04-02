@@ -97,20 +97,6 @@
         "contactPhone": "+1 (263) 324-9699"
       },
       "id": "V0xjAbDP0fI"
-    },
-    {
-      "type": "Internship",
-      "title": "Cupiditate labore la",
-      "description": "Aliquip veniam dign",
-      "salary": "$150K - $175K",
-      "location": "In dolores aut modi ",
-      "company": {
-        "name": "Odonnell and Santos Trading",
-        "description": "Inventore fuga Qui ",
-        "contactEmail": "juxyc@mailinator.com",
-        "contactPhone": "+1 (125) 811-1972"
-      },
-      "id": "_4fJec2WgXY"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
